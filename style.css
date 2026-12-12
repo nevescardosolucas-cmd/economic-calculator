@@ -1,0 +1,83 @@
+/* Estilização da aplicação JS e da página HTML: */
+
+/* Estilo do fundo da página inteira: */
+body{
+/* Tamanho e Espaçamento: */
+	margin:0;
+	padding:20px;
+/* Posicionamento e Layout: */
+	display:flex;
+	justify-content:center;
+/* Bordas e Aparência: */
+	background-color:#e2e8f0;
+/* Tipografia: */
+	font-family:Arial, sans-serif;
+}
+
+/* Estilo da caixa branca que envolve a aplicação JS: */
+.container{
+/* Tamanho e Espaçamento: */
+	width:100%;
+	max-width:450px;
+	padding:25px;
+/* Bordas e Aparência: */
+	background-color:#ffffff;
+	border-radius:12px;
+	box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
+}
+/* Assegura que padding e bordas não vazem campos fora da caixa. */
+*{box-sizing:border-box;}
+
+/* Estilo do título principal: */
+h1{
+/* Tamanho e Espaçamento: */
+	margin-top:0;
+	margin-bottom:20px;
+/* Tipografia: */
+	font-size:22px;
+	color:#1e3a8a;
+	text-align:center;
+}
+
+/* Estilo das perguntas (labels): */
+label{
+/* Tamanho e Espaçamento: */
+	display:block;
+	margin-top:15px;
+	margin-bottom:5px;
+/* Tipografia: */
+	font-weight:bold;
+}
+
+/* Estilo das caixas de resposta: */
+input, select{
+/* Tamanho e Espaçamento: */
+	width:100%;
+	padding:12px;
+/* Bordas e Aparência: */
+	border:1px solid #cbd5e1;
+    	border-radius:8px;
+/* Tipografia: */
+	font-size:16px;
+}
+
+/* Estilo dos botões: */
+button{
+/* Tamanho e Espaçamento: */
+	width:100%;
+	padding:12px;
+	margin-top:20px;
+/* Bordas e Aparência: */
+	border:1px solid #cbd5e1;
+	border-radius:6px;
+    background-color:#28a745;
+/* Tipografia: */
+    color:white;
+	font-size:16px;
+	font-weight:bold;
+/* Interatividade: */
+    cursor:pointer;
+}
+
+/* Escurece o botão ao sobrepor-lhe o ponteiro do mouse:*/
+button:hover{background-color:#218838;}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Calculadora de Consumo</title>
+        <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+	<div class="container"> <!-- Caixa para agrupar toda a calculadora dentro da página. -->
+		<h1>Calculadora de Consumo de Energia</h1>
+	
+		<label for="potencia">Informe a potência do aparelho(Watts):</label>
+		<select id="potencia">
+			<option value="120">FRIGOBAR (120W)</option>
+			<option value="1800">CHURRASQUEIRA ELÉTRICA (1800W)</option>
+			<option value="150">AMPLIFICADOR DE SOM (150W)</option>
+			<option value="100">LEDS DE PISCINA (100W)</option>
+			<option value="130">VENTILADOR DE PAREDE (130W)</option>
+			<option value="1100">AR-CONDICIONADO SPLIT 12000 BTU'S (1100W)</option>
+			<option value="550">BOMBA DE FILTRAGEM DA PISCINA (550W)</option>
+			<option value="90">TV 43'' DO SALÃO (90W)</option>
+		</select>
+	
+		<label for="horas">Por quantas horas fica ligado?</label>
+		<input type="number" id="horas">
+	
+		<label for="dias">Por quantos dias fica ligado?</label>
+		<input type="number" id="dias">
+	
+		<label for="tarifa">Qual o custo da tarifa de energia?</label>
+		<input type="number" id="tarifa" step="0.01" value="1.30">
+	
+		<button id="btnCalcular">Calcular Consumo:</button>
+		<div id="resultado"></div>
+	</div> <!-- Fecha a caixa-contêiner que abriga a calculadora na página. -->
+		<script src="calculadora.js"></script>
+	</body>
+</html>
